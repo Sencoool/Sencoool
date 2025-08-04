@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white" />
 </p>
 
----
+
 
 ## 🧑‍💻 Tech Stacks
 
@@ -29,7 +29,6 @@
   <img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white" />
 </p>
 
----
 
 ## 📚 Languages I’ve Learned
 
@@ -41,13 +40,6 @@
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
 </p>
-
----
-
-## 📫 Let’s Connect!
-I'm always happy to talk about tech or code 😄  
-You can reach me via [Email](jiramet.sakulkitthavorn@gmail.com)
-
 
 <!--
 **Sencoool/Sencoool** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
