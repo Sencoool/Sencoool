@@ -1,11 +1,14 @@
 ## 👋 Hello there
 **I'm Sencoool** – a developer based in **🌃 Bangkok**
 
-🎓 Graduated from KMUTNB, passionate about software architecture.<br>
-⚡ Bridging the gap between beautiful frontends and robust backend systems.<br>
-🌱 Currently learning and building full-stack projects.<br>
-🔭 Working on my personal **AI Integration** – stay tuned!<br>
-📫 Actively seeking new challenges in software engineering.
+<small>
+  🎓 Graduated from KMUTNB, passionate about software architecture.<br>
+  ⚡ Bridging the gap between beautiful frontends and robust backend systems.<br>
+  🌱 Currently learning and building full-stack projects.<br>
+  🔭 Working on my personal <b>AI Integration</b> – stay tuned!<br>
+  📫 Actively seeking new challenges in software engineering.
+</small>
+
 ---
 
 ## 🧠 Currently Learning
